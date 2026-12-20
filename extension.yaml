@@ -1,0 +1,6 @@
+Id: LangPatch_Script
+Name: Lang Patch
+Author: Javier Díaz
+Version: 1.0
+Module: LangPatch.psm1
+Type: Script
